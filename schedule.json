@@ -129,6 +129,12 @@
             "description": "East coast artists in a multi-genre program!",
             "time": "6:00 PM",
             "imgUrl": "assets/MetaFaction.png"
+        },
+        {
+            "show": "The Mad Wanderer",
+            "description": "Obscure, off-beat, and unusual!",
+            "time": "7:00 PM",
+            "imgUrl": "assets/MadWandererTVslide.png"
         }
     ],
     "wed": [
